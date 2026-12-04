@@ -1,0 +1,8 @@
+{
+  "name": "cogitatio",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}
