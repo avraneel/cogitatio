@@ -11,5 +11,6 @@ test("loads and displays the title", () => {
 test("loads and displays register and signup buttons", () => {
   render(<Home />);
 
-  expect(screen.getByRole("button")).toBePresentInTheDocument();
+  expect(screen.getByRole("button", { name: /register/i })).toBeInTheDocument();
+  expect(screen.getByRole("button", { name: /login/i })).toBeInTheDocument();
 });
