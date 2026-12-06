@@ -5,6 +5,8 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [react()],
   tests: {
+    globals: true,
     environment: "jsdom",
+    setupFiles: "./tests/setup.js",
   },
 });
