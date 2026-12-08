@@ -1,0 +1,37 @@
+.formPage {
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.formHeading {
+  text-align: center;
+}
+
+.form {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.formBody {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.formItem {
+  display: grid;
+  align-content: center;
+  gap: 0.5rem;
+}
+
+.inputElement {
+  border-radius: 0.5rem;
+  border: 1px solid var(--received-bubble-bg);
+  padding: 0.5rem 1rem;
+}
