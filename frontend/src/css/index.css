@@ -1,0 +1,13 @@
+:root {
+  --bg: #fff;
+  --primary-text: #000;
+  --primary-button-bg: #007d0d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000;
+    ---primary-text: #fff;
+    --primary-button-bg: #007d0d;
+  }
+}
