@@ -1,11 +1,20 @@
 import { render, screen } from "@testing-library/react";
 import "@testing-library/jest-dom";
 import Register from "../components/Register";
+import { MemoryRouter } from "react-router";
+
+beforeEach(() => {
+  render(
+    <MemoryRouter>
+      <Register />
+    </MemoryRouter>,
+  );
+});
 
 test("loads correct heading", () => {
-  render(<Register />);
-
-  screen.getByRole("heading", { name: /register/i }).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", { name: /register/i }),
+  ).toBeInTheDocument();
 });
 
 test("displays the username input field", () => {

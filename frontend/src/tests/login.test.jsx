@@ -1,14 +1,25 @@
 import { render, screen } from "@testing-library/react";
 import "@testing-library/jest-dom";
 import Login from "../components/Login";
+import { MemoryRouter } from "react-router";
 
 test("loads correct heading", () => {
-  render(<Login />);
+  render(
+    <MemoryRouter>
+      <Login />
+    </MemoryRouter>,
+  );
 
-  screen.getByRole("heading", { name: /login/i }).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: /log in/i })).toBeInTheDocument();
 });
 
 test("displays the username input field", () => {
+  render(
+    <MemoryRouter>
+      <Login />
+    </MemoryRouter>,
+  );
+
   const username = screen.getByLabelText("Username *");
   expect(username).toBeVisible();
   expect(username).toBeRequired();
@@ -16,6 +27,12 @@ test("displays the username input field", () => {
 });
 
 test("displays the password input field", () => {
+  render(
+    <MemoryRouter>
+      <Login />
+    </MemoryRouter>,
+  );
+
   const passwd = screen.getByLabelText("Password *");
   expect(passwd).toBeVisible();
   expect(passwd).toBeRequired();
