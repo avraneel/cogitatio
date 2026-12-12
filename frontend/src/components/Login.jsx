@@ -4,6 +4,8 @@ import Logo from "./Logo";
 import SecondaryButton from "./buttons/SecondaryButton";
 
 export default function Login() {
+  async function handleSubmit() {}
+
   return (
     <div className={formStyles.formPage}>
       <Logo />

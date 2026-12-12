@@ -1,13 +1,23 @@
 :root {
   --bg: #fff;
-  --primary-text: #000;
-  --primary-button-bg: #007d0d;
+  --body-text: #000;
+  --accent-color: #007d0d;
+  --secondary-button-bg: #767474;
+  --button-text: #fff;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #000;
-    ---primary-text: #fff;
+    --body-text: #fff;
     --primary-button-bg: #16b325;
   }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--body-text);
+  font-family: "Inter Variable", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }

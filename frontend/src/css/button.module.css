@@ -1,33 +1,23 @@
 .buttonPrimary {
-  background-color: var(--primary-btn-bg);
-  color: var(--primary-btn-txt);
+  background-color: var(--accent-color);
+  color: var(--button-text);
   cursor: pointer;
   text-align: center;
   border: none;
   border-radius: 1rem;
   padding: 1rem 2rem;
   text-decoration: none;
-}
-
-.buttonPrimary:hover {
-  background-color: var(--hover-btn-bg);
 }
 
 .buttonSecondary {
-  background-color: var(--secondary-btn-bg);
-  color: var(--secondary-btn-txt);
-  color: #000;
+  background-color: var(--secondary-button-bg);
+  color: var(--button-text);
   cursor: pointer;
   text-align: center;
   border: none;
   border-radius: 1rem;
   padding: 1rem 2rem;
   text-decoration: none;
-}
-
-.buttonSecondary:hover {
-  background-color: var(--hover-btn-bg);
-  color: var(--btn-txt);
 }
 
 .btnPanel {

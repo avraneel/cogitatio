@@ -1,1 +1,5 @@
-export default function Feed() {}
+export default function Feed() {
+  const posts;
+
+  return <ul></ul>;
+}
