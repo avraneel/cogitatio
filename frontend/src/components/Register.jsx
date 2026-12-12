@@ -1,7 +1,12 @@
+import formStyles from "../css/form.module.css";
+import btnStyles from "../css/button.module.css";
+import SecondaryButton from "./buttons/SecondaryButton";
+
 export default function Register() {
+  async function handleSubmit() {}
+
   return (
     <div className={formStyles.formPage}>
-      <Logo />
       <h1 className={formStyles.formHeading}>Register</h1>
       <form onSubmit={handleSubmit} method="post" className={formStyles.form}>
         <div className={formStyles.formBody}>
