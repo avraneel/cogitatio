@@ -1,25 +1,21 @@
-import { faker } from "@faker-js/faker";
+import styles from "../css/feed.module.css";
 
-export default function Feed() {
-  const posts = [];
-
-  for (let i = 0; i < 15; i++) {
-    posts.push({
-      title: faker.lorem.lines(1),
-      body: faker.lorem.paragraphs(),
-    });
+export default function Feed({ posts }) {
+  let postComponents = [];
+  if (posts) {
+    postComponents = posts.map((post) => (
+      <li key={post.id}>
+        <PostItem title={post.title} body={post.body} />
+      </li>
+    ));
   }
 
-  const postComponents = posts.map((post) => (
-    <li key={post.id}>
-      <PostItem title={post.title} body={post.body} />
-    </li>
-  ));
-
   return (
-    <div>
+    <div className={styles.feedParentContainer}>
       <h1>Feed</h1>
-      <ul>{postComponents}</ul>
+      <div>
+        <ul className={styles.feedContainer}>{postComponents}</ul>
+      </div>
     </div>
   );
 }

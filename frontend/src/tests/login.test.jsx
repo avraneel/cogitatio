@@ -39,3 +39,13 @@ test("displays the password input field", () => {
   expect(passwd).toHaveAttribute("type", "password");
   expect(passwd).toHaveAttribute("name", "password");
 });
+
+test("displays the submit button", () => {
+  render(
+    <MemoryRouter>
+      <Login />
+    </MemoryRouter>,
+  );
+
+  expect(screen.getByRole("button", { name: /log in/i })).toBeInTheDocument();
+});

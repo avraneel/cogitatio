@@ -1,5 +1,15 @@
+.feedParentContainer {
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  padding: 2rem;
+  gap: 3rem;
+}
+
 .feedContainer {
   display: grid;
   justify-content: center;
-  gap: 1rem;
+  align-content: center;
+  gap: 2rem;
+  list-style-type: none;
 }
