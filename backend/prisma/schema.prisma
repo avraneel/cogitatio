@@ -11,3 +11,22 @@ generator client {
 datasource db {
   provider = "postgresql"
 }
+
+model User {
+  id       Int      @id @default(autoincrement())
+  username String
+  dob      DateTime
+}
+
+model Posts {
+  id         Int      @id @default(autoincrement())
+  title      String
+  body       String
+  dateOfPost DateTime
+}
+
+model Comments {
+  comment_id    Int      @id @default(autoincrement())
+  content       String
+  dateOfComment DateTime
+}
