@@ -13,20 +13,29 @@ datasource db {
 }
 
 model User {
-  id       Int      @id @default(autoincrement())
+  id       Int       @id @default(autoincrement())
   username String
   dob      DateTime
+  posts    Post[]
+  comments Comment[]
 }
 
-model Posts {
-  id         Int      @id @default(autoincrement())
+model Post {
+  id         Int       @id @default(autoincrement())
+  author     User      @relation(fields: [authorId], references: [id])
+  authorId   Int
   title      String
   body       String
   dateOfPost DateTime
+  comments   Comment[]
 }
 
-model Comments {
+model Comment {
   comment_id    Int      @id @default(autoincrement())
+  author        User     @relation(fields: [authorId], references: [id])
+  authorId      Int
+  parentPost    Post     @relation(fields: [postId], references: [id])
+  postId        Int
   content       String
   dateOfComment DateTime
 }
